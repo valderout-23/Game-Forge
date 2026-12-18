@@ -1,0 +1,19 @@
+{
+  "name": "set-sail-survive",
+  "productName": "Set Sail Survive",
+  "version": "1.0.0",
+  "description": "Voxel sailing, fishing and trading game",
+  "author": "valderout-23 <valderout-23@users.noreply.github.com>",
+  "homepage": "https://github.com/valderout-23/Game-Forge",
+  "license": "UNLICENSED",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --linux AppImage deb" },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "com.valderout.setsailsurvive",
+    "productName": "Set Sail Survive",
+    "files": ["main.js", "set-sail-survive.html", "build/icon.png"],
+    "linux": { "target": ["AppImage", "deb"], "category": "Game", "icon": "build/icon.png", "maintainer": "valderout-23 <valderout-23@users.noreply.github.com>" },
+    "artifactName": "${productName}-${version}.${ext}"
+  }
+}
