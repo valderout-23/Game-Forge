@@ -7,7 +7,7 @@
   "homepage": "https://github.com/valderout-23/Game-Forge",
   "license": "UNLICENSED",
   "main": "main.js",
-  "scripts": { "start": "electron .", "dist": "electron-builder --linux AppImage deb" },
+  "scripts": { "start": "electron .", "dist": "electron-builder --linux AppImage deb --publish never" },
   "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" },
   "build": {
     "appId": "com.valderout.setsailsurvive",
